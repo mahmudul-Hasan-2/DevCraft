@@ -105,7 +105,7 @@ const ExploreAssets = async ({ searchParams }: PageProps) => {
 
   return (
     /* Full-width container to ensure background spans 100% of the screen width */
-    <div className="min-h-screen w-full bg-[#0F172A] text-slate-100 font-sans">
+    <div className="min-h-screen w-full bg-slate-950 text-slate-100 font-sans">
       {/* Centered content wrapper limited to max-w-7xl */}
       <div className="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
         {/* Upper Content / Heading Section */}

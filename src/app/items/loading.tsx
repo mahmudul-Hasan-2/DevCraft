@@ -2,7 +2,7 @@ import React from "react";
 
 const ExploreLoading = () => {
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-slate-950 text-slate-100 max-w-full mx-auto px-4 py-12 sm:px-6 lg:px-8">
       {/* Upper Content Skeleton */}
       <div className="mb-10 space-y-3 animate-pulse">
         <div className="h-10 bg-slate-800/60 rounded-xl w-48 md:w-64" />
@@ -13,7 +13,7 @@ const ExploreLoading = () => {
       <div className="bg-slate-900/20 border border-slate-800/60 p-6 rounded-2xl mb-8 flex flex-col md:flex-row gap-4 items-end animate-pulse">
         <div className="w-full md:flex-1 space-y-2">
           <div className="h-3 bg-slate-800/60 rounded w-20" />
-          <div className="h-11 bg-slate-800/40 rounded-xl w-full" />
+          <div className="h-11 bg-slate-800/40  rounded-xl w-full" />
         </div>
         <div className="w-full md:w-56 space-y-2">
           <div className="h-3 bg-slate-800/60 rounded w-16" />

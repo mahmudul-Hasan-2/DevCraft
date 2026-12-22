@@ -63,7 +63,7 @@ const FilterPanel: React.FC = () => {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-slate-800/40 backdrop-blur-md p-6 rounded-2xl border border-slate-750/80 mb-8 flex flex-col lg:flex-row gap-4 items-end shadow-xl"
+      className="bg-slate-800/40 backdrop-blur-md p-6 rounded-2xl border border-white/20 mb-8 flex flex-col lg:flex-row gap-4 items-end shadow-xl"
     >
       {/* Search Input */}
       <div className="w-full lg:flex-1">

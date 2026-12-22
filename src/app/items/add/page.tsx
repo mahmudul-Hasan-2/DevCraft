@@ -91,7 +91,7 @@ const SellAssetPage = () => {
   };
 
   return (
-    <div className="min-h-screen w-full bg-[#0F172A] text-slate-100 py-10 px-4 sm:px-6 lg:px-8 font-sans">
+    <div className="min-h-screen w-full bg-slate-950 text-slate-100 py-10 px-4 sm:px-6 lg:px-8 font-sans">
       <div className="max-w-3xl mx-auto">
         {/* Page Heading */}
         <div className="mb-8 text-center md:text-left">
@@ -105,7 +105,7 @@ const SellAssetPage = () => {
         </div>
 
         {/* Main Form Container */}
-        <div className="bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 shadow-xl">
+        <div className="bg-slate-950 p-6 sm:p-8 rounded-2xl border border-slate-800 shadow-xl">
           <form onSubmit={handleSubmit} className="space-y-5">
             {/* Alerts */}
             {error && (

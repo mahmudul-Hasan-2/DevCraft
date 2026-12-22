@@ -67,8 +67,8 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-950 px-4 py-12 sm:px-6 lg:px-8 font-sans">
-      <div className="w-full max-w-md space-y-8 rounded-2xl border border-zinc-800 bg-zinc-900 p-8 shadow-xl shadow-black/40">
+    <div className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-12 sm:px-6 lg:px-8 font-sans">
+      <div className="w-full max-w-md space-y-8 rounded-2xl border border-zinc-800 bg-slate-950 p-8 shadow-xl shadow-black/40">
         {/* Header */}
         <div className="text-center">
           <h2 className="text-2xl font-semibold tracking-tight text-zinc-50">
