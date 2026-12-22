@@ -100,7 +100,7 @@ export default function RegisterPage() {
                 onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
                   setName(e.target.value)
                 }
-                className="mt-1 block w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
+                className="mt-1 block w-full rounded-lg border border-zinc-700 bg-transparent px-3 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
                 placeholder="John Doe"
               />
             </div>
@@ -123,7 +123,7 @@ export default function RegisterPage() {
                 onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
                   setEmail(e.target.value)
                 }
-                className="mt-1 block w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
+                className="mt-1 block w-full rounded-lg border border-zinc-700 bg-transparent px-3 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
                 placeholder="name@example.com"
               />
             </div>
@@ -145,7 +145,7 @@ export default function RegisterPage() {
                 onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
                   setImageUrl(e.target.value)
                 }
-                className="mt-1 block w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
+                className="mt-1 block w-full rounded-lg border border-zinc-700 bg-transparent px-3 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
                 placeholder="https://example.com/avatar.jpg"
               />
             </div>
@@ -170,7 +170,7 @@ export default function RegisterPage() {
                     setPassword(e.target.value)
                   }
                   onKeyDown={handlePasswordKeyDown}
-                  className="block w-full rounded-lg border border-zinc-700 bg-zinc-950 pl-3 pr-10 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
+                  className="block w-full rounded-lg border border-zinc-700 bg-transparent pl-3 pr-10 py-2.5 text-zinc-100 placeholder-zinc-500 shadow-sm focus:border-zinc-500 focus:outline-none focus:ring-1 focus:ring-zinc-500 sm:text-sm"
                   placeholder="••••••••"
                 />
 
